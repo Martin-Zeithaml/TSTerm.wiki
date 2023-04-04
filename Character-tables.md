@@ -1,0 +1,157 @@
+# Character tables
+Following character tables are defined:
+- 037: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1047: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 273: German/Austrian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 277: Danish/Norwegian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 278: Finnish/Swedish
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 280: Italian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 284: Spain/Latin America
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 290: Japanese Katakana
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 297: French
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 420: Arabic (type 4)
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 424: Hebrew
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 500: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 838: Thai
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 870: Croat/Czech/Polish/Serbian/Slovak
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 875: Greek
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 918: Urdu
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 924: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 937: Chinese Traditional
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 4,151,0,37
+  - CGCSGID Extended: 3,167,3,67
+  - Extended Table: Yes
+- 935: Chinese Simplified
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 4,150,3,68
+  - CGCSGID Extended: 3,169,3,69
+  - Extended Table: Yes
+- 930: Japanese
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 4,148,1,34
+  - CGCSGID Extended: 3,233,1,44
+  - Extended Table: Yes
+- 931: Japanese
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 0,101,0,37
+  - CGCSGID Extended: 3,233,1,44
+  - Extended Table: Yes
+- 939: Japanese
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 4,148,4,3
+  - CGCSGID Extended: 3,233,1,44
+  - Extended Table: Yes
+- 1390: Japanese
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 255,255,33,34
+  - Unicode Euro: 225
+  - CGCSGID Extended: 255,255,65,44
+  - Extended Table: Yes
+  - Unicode Euro for DBCS: 66,225
+- 1399: Japanese
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 255,255,20,3
+  - Unicode Euro: 225
+  - CGCSGID Extended: 255,255,65,44
+  - Extended Table: Yes
+  - Unicode Euro for DBCS: 66,225
+- 933: Korean
+  - Font: NSimSun
+  - DBCS: Yes
+  - CGCSGID Base: 4,149,3,65
+  - CGCSGID Extended: 3,166,3,66
+  - Extended Table: Yes
+- 1025: Cyrillic(Russian)
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1026: Turkish
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1097: Farsi Bilingual
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1112: Baltic Multilingual
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1137: Devanagari
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+- 1140: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1141: German/Austrian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1142: Danish/Norwegian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 90
+- 1143: Finnish/Swedish
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 90
+- 1144: Italian
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1145: Spain/Latin America
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1147: French
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1148: International
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
+- 1153: Croat/Czech/Polish/Serbian/Slovak
+  - Font: Lucida Console, Monaco, monospace
+  - DBCS: No
+  - Unicode Euro: 159
