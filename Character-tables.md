@@ -55,54 +55,54 @@ Following character tables are defined:
 - 937: Chinese Traditional
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 4,151,0,37
-  - CGCSGID Extended: 3,167,3,67
+  - CGCSGID Base: 4, 151, 0, 37
+  - CGCSGID Extended: 3, 167, 3, 67
   - Extended Table: Yes
 - 935: Chinese Simplified
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 4,150,3,68
-  - CGCSGID Extended: 3,169,3,69
+  - CGCSGID Base: 4, 150, 3, 68
+  - CGCSGID Extended: 3, 169, 3, 69
   - Extended Table: Yes
 - 930: Japanese
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 4,148,1,34
-  - CGCSGID Extended: 3,233,1,44
+  - CGCSGID Base: 4, 148, 1, 34
+  - CGCSGID Extended: 3, 233, 1, 44
   - Extended Table: Yes
 - 931: Japanese
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 0,101,0,37
-  - CGCSGID Extended: 3,233,1,44
+  - CGCSGID Base: 0, 101, 0, 37
+  - CGCSGID Extended: 3, 233, 1, 44
   - Extended Table: Yes
 - 939: Japanese
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 4,148,4,3
-  - CGCSGID Extended: 3,233,1,44
+  - CGCSGID Base: 4, 148, 4, 3
+  - CGCSGID Extended: 3, 233, 1, 44
   - Extended Table: Yes
 - 1390: Japanese
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 255,255,33,34
+  - CGCSGID Base: 255, 255, 33, 34
   - Unicode Euro: 225
-  - CGCSGID Extended: 255,255,65,44
+  - CGCSGID Extended: 255, 255, 65, 44
   - Extended Table: Yes
-  - Unicode Euro for DBCS: 66,225
+  - Unicode Euro for DBCS: 66, 225
 - 1399: Japanese
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 255,255,20,3
+  - CGCSGID Base: 255, 255, 20, 3
   - Unicode Euro: 225
-  - CGCSGID Extended: 255,255,65,44
+  - CGCSGID Extended: 255, 255, 65, 44
   - Extended Table: Yes
-  - Unicode Euro for DBCS: 66,225
+  - Unicode Euro for DBCS: 66, 225
 - 933: Korean
   - Font: NSimSun
   - DBCS: Yes
-  - CGCSGID Base: 4,149,3,65
-  - CGCSGID Extended: 3,166,3,66
+  - CGCSGID Base: 4, 149, 3, 65
+  - CGCSGID Extended: 3, 166, 3, 66
   - Extended Table: Yes
 - 1025: Cyrillic(Russian)
   - Font: Lucida Console, Monaco, monospace
